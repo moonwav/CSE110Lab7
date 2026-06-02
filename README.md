@@ -6,4 +6,4 @@ William Wang
 
 3. Navigation mode analyzes the page right as it loads, whereas Snapshot mode analyzes the page in its current state at a single frozen moment.
 
-4. Add a <meta> description; Add a [lang] attribute to <html>; Reduce the network dependency chain.
+4. Add a <meta> description; Add a [lang] attribute to html; Reduce the network dependency chain.
